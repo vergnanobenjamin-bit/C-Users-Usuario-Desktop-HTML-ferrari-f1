@@ -1,0 +1,101 @@
+@include responsive($tablet) {
+
+    .site-header {
+
+        .nav-link {
+            margin-left: 0;
+            padding: 12px 0;
+        }
+
+        .navbar-collapse {
+            margin-top: 20px;
+            padding: 20px;
+            background: $black;
+        }
+    }
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .cta-box {
+        padding: 50px 30px;
+
+        h2 {
+            font-size: 2.5rem;
+        }
+    }
+
+    .timeline-item {
+        grid-template-columns: 80px 1fr;
+        gap: 20px;
+    }
+
+    .spec-table {
+        grid-template-columns: repeat(2, 1fr);
+
+        > div:nth-child(2) {
+            border-right: 0;
+        }
+    }
+
+}
+
+@include responsive($mobile) {
+
+    .hero {
+
+        h1 {
+            font-size: 3.2rem;
+        }
+    }
+
+    .page-hero {
+        min-height: 55vh;
+
+        h1 {
+            font-size: 3rem;
+        }
+    }
+
+    .section-heading {
+
+        h2 {
+            font-size: 2.3rem;
+        }
+    }
+
+    .driver-image {
+        height: 350px;
+    }
+
+    .driver-content {
+        padding: 30px;
+    }
+
+    .car-placeholder {
+
+        span {
+            font-size: 4rem;
+        }
+    }
+
+    .spec-table {
+        grid-template-columns: 1fr;
+
+        > div {
+            border-right: 0;
+        }
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+}

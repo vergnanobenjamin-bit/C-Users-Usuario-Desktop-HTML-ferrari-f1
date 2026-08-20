@@ -1,0 +1,32 @@
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin responsive($size) {
+    @media (max-width: $size) {
+        @content;
+    }
+}
+
+@mixin section-title {
+    max-width: 750px;
+    margin-bottom: 40px;
+
+    h2 {
+        font-size: 3rem;
+        font-weight: 800;
+        line-height: 1.1;
+
+        span {
+            color: $red;
+        }
+    }
+}

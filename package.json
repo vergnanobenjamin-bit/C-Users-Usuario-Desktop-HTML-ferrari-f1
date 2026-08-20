@@ -1,0 +1,12 @@
+{
+  "name": "ferrari-f1-web",
+  "version": "1.0.0",
+  "description": "Proyecto académico de sitio institucional sobre Scuderia Ferrari en Fórmula 1",
+  "scripts": {
+    "sass": "sass scss/style.scss css/styles.css",
+    "sass:watch": "sass --watch scss/style.scss css/styles.css"
+  },
+  "devDependencies": {
+    "sass": "^1.89.2"
+  }
+}

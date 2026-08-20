@@ -1,0 +1,45 @@
+.site-footer {
+    padding: 60px 0 25px;
+    background: $black;
+    color: $white;
+
+    .footer-content {
+        @include flex-between;
+
+        padding-bottom: 40px;
+        border-bottom: 1px solid rgba($white, 0.15);
+    }
+
+    .footer-brand {
+        display: block;
+        margin-bottom: 10px;
+        font-weight: 800;
+        letter-spacing: 2px;
+    }
+
+    p {
+        color: #999;
+        font-size: 0.8rem;
+    }
+
+    .footer-links {
+        display: flex;
+        gap: 25px;
+
+        a {
+            color: #aaa;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            transition: color $transition;
+
+            &:hover {
+                color: $red;
+            }
+        }
+    }
+
+    .footer-bottom {
+        padding-top: 25px;
+    }
+}

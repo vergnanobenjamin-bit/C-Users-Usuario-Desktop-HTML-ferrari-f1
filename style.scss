@@ -1,0 +1,23 @@
+@use "variables";
+@use "mixins";
+@use "reset";
+@use "header";
+@use "footer";
+@use "home";
+@use "pages";
+@use "responsive";
+
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
